@@ -8,252 +8,318 @@
 </head>
 <body>
 
-    <nav class="navbar">
-        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
-        <span class="nav-text">THE ART OF PHOTOGRAPHY</span>
-        <span class="nav-right">EST. 2026</span>
-    </nav>
+<nav class="navbar">
+    <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+    <span class="nav-text">THE ART OF PHOTOGRAPHY</span>
+    <span class="nav-right">EST. 2026</span>
+</nav>
 
-    <header class="hero">
-        <p class="eyebrow">A COLLECTION OF MOMENTS</p>
-        <h1>Image <i>Gallery.</i></h1>
-        <p class="hero-text">
-            Discover the beauty of the world through a different lens.
-        </p>
-    </header>
+<header class="hero">
+    <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+    <h1>Image <i>Gallery.</i></h1>
+    <p class="hero-text">
+        Discover the beauty of the world through a different lens.
+    </p>
+</header>
 
-    <main class="container">
+<main class="container">
 
-        <section class="gallery-heading">
-            <div>
-                <p class="eyebrow">THE COLLECTION</p>
-                <h2>Selected Photographs</h2>
-            </div>
-            <p id="result-count">08 PHOTOGRAPHS</p>
-        </section>
-
-        <section class="toolbar">
-            <div class="categories">
-                <button class="category active" data-category="all">
-                    All <span>08</span>
-                </button>
-                <button class="category" data-category="nature">
-                    Nature <span>03</span>
-                </button>
-                <button class="category" data-category="architecture">
-                    Architecture <span>03</span>
-                </button>
-                <button class="category" data-category="urban">
-                    Urban <span>02</span>
-                </button>
-            </div>
-        </section>
-
-        <section class="tone-section">
-            <span class="tone-label">IMAGE TONE</span>
-            <div class="tone-buttons">
-                <button class="tone active" data-tone="original">Original</button>
-                <button class="tone" data-tone="noir">Noir</button>
-                <button class="tone" data-tone="warm">Warm Film</button>
-                <button class="tone" data-tone="vivid">Vivid</button>
-                <button class="tone" data-tone="cool">Cool Mist</button>
-            </div>
-        </section>
-
-        <section class="gallery" id="gallery">
-
-            <article class="photo-card"
-                data-category="nature"
-                data-title="Morning Serenity"
-                data-location="Swiss Alps"
-                data-description="A peaceful sunrise over the beautiful mountain landscape."
-                data-camera="Canon EOS R5"
-                data-lens="24-70mm"
-                data-settings="f/2.8 · 1/500s">
-
-                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900"
-                    alt="Morning landscape">
-                <div class="photo-info">
-                    <span>NATURE / 01</span>
-                    <h3>Morning Serenity</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="architecture"
-                data-title="Urban Geometry"
-                data-location="New York"
-                data-description="A study of modern architectural shapes and lines."
-                data-camera="Sony A7 III"
-                data-lens="35mm"
-                data-settings="f/4 · 1/250s">
-
-                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900"
-                    alt="Modern architecture">
-                <div class="photo-info">
-                    <span>ARCHITECTURE / 02</span>
-                    <h3>Urban Geometry</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="urban"
-                data-title="City After Dark"
-                data-location="Tokyo"
-                data-description="The energy and beauty of a city after sunset."
-                data-camera="Nikon Z6"
-                data-lens="50mm"
-                data-settings="f/1.8 · 1/125s">
-
-                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900"
-                    alt="City at night">
-                <div class="photo-info">
-                    <span>URBAN / 03</span>
-                    <h3>City After Dark</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="nature"
-                data-title="Into The Wild"
-                data-location="Green Forest"
-                data-description="A quiet journey into the heart of a green forest."
-                data-camera="Canon EOS R6"
-                data-lens="70-200mm"
-                data-settings="f/3.5 · 1/320s">
-
-                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900"
-                    alt="Green forest">
-                <div class="photo-info">
-                    <span>NATURE / 04</span>
-                    <h3>Into The Wild</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="architecture"
-                data-title="Concrete Dreams"
-                data-location="Modern City"
-                data-description="An artistic view of contemporary architecture."
-                data-camera="Sony A7 IV"
-                data-lens="24mm"
-                data-settings="f/5.6 · 1/200s">
-
-                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900"
-                    alt="Modern building">
-                <div class="photo-info">
-                    <span>ARCHITECTURE / 05</span>
-                    <h3>Concrete Dreams</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="urban"
-                data-title="Street Stories"
-                data-location="City Streets"
-                data-description="Every street has a story waiting to be discovered."
-                data-camera="Fujifilm XT5"
-                data-lens="35mm"
-                data-settings="f/2 · 1/400s">
-
-                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900"
-                    alt="City streets">
-                <div class="photo-info">
-                    <span>URBAN / 06</span>
-                    <h3>Street Stories</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="nature"
-                data-title="The Silent Lake"
-                data-location="Mountain Valley"
-                data-description="A calm reflection surrounded by majestic mountains."
-                data-camera="Nikon D850"
-                data-lens="24-120mm"
-                data-settings="f/8 · 1/160s">
-
-                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
-                    alt="Mountain lake">
-                <div class="photo-info">
-                    <span>NATURE / 07</span>
-                    <h3>The Silent Lake</h3>
-                </div>
-            </article>
-
-            <article class="photo-card"
-                data-category="architecture"
-                data-title="Golden Structure"
-                data-location="City Centre"
-                data-description="A beautiful composition of light and architecture."
-                data-camera="Canon EOS R5"
-                data-lens="50mm"
-                data-settings="f/2.8 · 1/250s">
-
-                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900"
-                    alt="Golden architecture">
-                <div class="photo-info">
-                    <span>ARCHITECTURE / 08</span>
-                    <h3>Golden Structure</h3>
-                </div>
-            </article>
-
-        </section>
-
-        <p class="empty-message" id="empty-message">
-            No photographs found.
-        </p>
-
-    </main>
-
-    <footer>
-        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
-        <p>CAPTURING MOMENTS · CREATING STORIES</p>
-        <p>© 2026 Lumière Photography Gallery</p>
-    </footer>
-
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-
-        <button class="close" id="close">&times;</button>
-
-        <div class="lightbox-content">
-
-            <div class="image-area">
-                <button class="nav-btn" id="prev">&#10094;</button>
-                <img src="" id="large-image" alt="Gallery preview">
-                <button class="nav-btn" id="next">&#10095;</button>
-            </div>
-
-            <div class="image-details">
-                <div>
-                    <p class="eyebrow" id="photo-category"></p>
-                    <h2 id="photo-title"></h2>
-                    <p id="photo-description"></p>
-                    <p class="location" id="photo-location"></p>
-                </div>
-
-                <div class="camera-info">
-                    <span>CAMERA</span>
-                    <p id="camera"></p>
-                    <span>LENS</span>
-                    <p id="lens"></p>
-                    <span>SETTINGS</span>
-                    <p id="settings"></p>
-                </div>
-            </div>
-
-            <div class="lightbox-bottom">
-                <span id="slide-count">01 / 08</span>
-                <button id="slideshow">▶ START SLIDESHOW</button>
-            </div>
-
-            <div class="thumbnails" id="thumbnails"></div>
-
+    <section class="gallery-heading">
+        <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2>Selected Photographs</h2>
         </div>
-    </div>
+        <p id="result-count">16 PHOTOGRAPHS</p>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="toolbar">
+        <div class="categories">
+            <button class="category active" data-category="all">All <span>16</span></button>
+            <button class="category" data-category="nature">Nature <span>03</span></button>
+            <button class="category" data-category="architecture">Architecture <span>03</span></button>
+            <button class="category" data-category="urban">Urban <span>02</span></button>
+            <button class="category" data-category="animals">Animals <span>04</span></button>
+            <button class="category" data-category="places">Places <span>04</span></button>
+        </div>
+    </section>
+
+    <section class="tone-section">
+        <span class="tone-label">IMAGE TONE</span>
+        <div class="tone-buttons">
+            <button class="tone active" data-tone="original">Original</button>
+            <button class="tone" data-tone="noir">Noir</button>
+            <button class="tone" data-tone="warm">Warm Film</button>
+            <button class="tone" data-tone="vivid">Vivid</button>
+            <button class="tone" data-tone="cool">Cool Mist</button>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+
+        
+        <article class="photo-card" data-category="nature"
+            data-title="Morning Serenity" data-location="Swiss Alps"
+            data-description="A peaceful sunrise over the beautiful mountain landscape."
+            data-camera="Canon EOS R5" data-lens="24-70mm"
+            data-settings="f/2.8 · 1/500s">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900" alt="Morning landscape">
+            <div class="photo-info">
+                <span>NATURE / 01</span>
+                <h3>Morning Serenity</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="architecture"
+            data-title="Urban Geometry" data-location="New York"
+            data-description="A study of modern architectural shapes and lines."
+            data-camera="Sony A7 III" data-lens="35mm"
+            data-settings="f/4 · 1/250s">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Modern architecture">
+            <div class="photo-info">
+                <span>ARCHITECTURE / 02</span>
+                <h3>Urban Geometry</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="urban"
+            data-title="City After Dark" data-location="Tokyo"
+            data-description="The energy and beauty of a city after sunset."
+            data-camera="Nikon Z6" data-lens="50mm"
+            data-settings="f/1.8 · 1/125s">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="City at night">
+            <div class="photo-info">
+                <span>URBAN / 03</span>
+                <h3>City After Dark</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="nature"
+            data-title="Into The Wild" data-location="Green Forest"
+            data-description="A quiet journey into the heart of a green forest."
+            data-camera="Canon EOS R6" data-lens="70-200mm"
+            data-settings="f/3.5 · 1/320s">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Green forest">
+            <div class="photo-info">
+                <span>NATURE / 04</span>
+                <h3>Into The Wild</h3>
+            </div>
+        </article>
+
+    
+        <article class="photo-card" data-category="architecture"
+            data-title="Concrete Dreams" data-location="Modern City"
+            data-description="An artistic view of contemporary architecture."
+            data-camera="Sony A7 IV" data-lens="24mm"
+            data-settings="f/5.6 · 1/200s">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900" alt="Modern building">
+            <div class="photo-info">
+                <span>ARCHITECTURE / 05</span>
+                <h3>Concrete Dreams</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="urban"
+            data-title="Street Stories" data-location="City Streets"
+            data-description="Every street has a story waiting to be discovered."
+            data-camera="Fujifilm XT5" data-lens="35mm"
+            data-settings="f/2 · 1/400s">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="City streets">
+            <div class="photo-info">
+                <span>URBAN / 06</span>
+                <h3>Street Stories</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="nature"
+            data-title="The Silent Lake" data-location="Mountain Valley"
+            data-description="A calm reflection surrounded by majestic mountains."
+            data-camera="Nikon D850" data-lens="24-120mm"
+            data-settings="f/8 · 1/160s">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Mountain lake">
+            <div class="photo-info">
+                <span>NATURE / 07</span>
+                <h3>The Silent Lake</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="architecture"
+            data-title="Golden Structure" data-location="City Centre"
+            data-description="A beautiful composition of light and architecture."
+            data-camera="Canon EOS R5" data-lens="50mm"
+            data-settings="f/2.8 · 1/250s">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Golden architecture">
+            <div class="photo-info">
+                <span>ARCHITECTURE / 08</span>
+                <h3>Golden Structure</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="animals"
+            data-title="Golden Companion" data-location="Nature"
+            data-description="A beautiful golden dog enjoying a peaceful moment."
+            data-camera="Canon EOS R5" data-lens="50mm"
+            data-settings="f/2.8 · 1/250s">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=900" alt="Golden dog">
+            <div class="photo-info">
+                <span>ANIMALS / 09</span>
+                <h3>Golden Companion</h3>
+            </div>
+        </article>
+
+    
+        <article class="photo-card" data-category="animals"
+            data-title="Curious Cat" data-location="Home"
+            data-description="A lovely cat captured in a beautiful portrait."
+            data-camera="Sony A7 III" data-lens="35mm"
+            data-settings="f/2 · 1/200s">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=900" alt="Cat">
+            <div class="photo-info">
+                <span>ANIMALS / 10</span>
+                <h3>Curious Cat</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="animals"
+            data-title="Wild Beauty" data-location="Countryside"
+            data-description="A beautiful horse in a natural setting."
+            data-camera="Nikon Z6" data-lens="70mm"
+            data-settings="f/3.5 · 1/320s">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=900" alt="Horse">
+            <div class="photo-info">
+                <span>ANIMALS / 11</span>
+                <h3>Wild Beauty</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="animals"
+            data-title="Colorful Wings" data-location="Garden"
+            data-description="A colorful butterfly resting among flowers."
+            data-camera="Canon EOS R6" data-lens="100mm"
+            data-settings="f/4 · 1/500s">
+            <img src="https://images.unsplash.com/photo-1559253664-ca249d4608c6?w=900" alt="Butterfly">
+            <div class="photo-info">
+                <span>ANIMALS / 12</span>
+                <h3>Colorful Wings</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="places"
+            data-title="Ocean Dreams" data-location="Tropical Beach"
+            data-description="A peaceful beach with beautiful blue ocean views."
+            data-camera="Sony A7 IV" data-lens="24mm"
+            data-settings="f/5.6 · 1/250s">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Beach">
+            <div class="photo-info">
+                <span>PLACES / 13</span>
+                <h3>Ocean Dreams</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="places"
+            data-title="Falling Waters" data-location="Waterfall"
+            data-description="A beautiful waterfall surrounded by nature."
+            data-camera="Canon EOS R5" data-lens="24-70mm"
+            data-settings="f/4 · 1/125s">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900" alt="Waterfall">
+            <div class="photo-info">
+                <span>PLACES / 14</span>
+                <h3>Falling Waters</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="places"
+            data-title="Mountain Escape" data-location="Mountain Valley"
+            data-description="Majestic mountains surrounded by beautiful scenery."
+            data-camera="Nikon D850" data-lens="24mm"
+            data-settings="f/8 · 1/160s">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain">
+            <div class="photo-info">
+                <span>PLACES / 15</span>
+                <h3>Mountain Escape</h3>
+            </div>
+        </article>
+
+        
+        <article class="photo-card" data-category="places"
+            data-title="Forest Journey" data-location="Green Forest"
+            data-description="A peaceful green forest filled with natural beauty."
+            data-camera="Sony A7 III" data-lens="35mm"
+            data-settings="f/3.5 · 1/200s">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Forest">
+            <div class="photo-info">
+                <span>PLACES / 16</span>
+                <h3>Forest Journey</h3>
+            </div>
+        </article>
+
+    </section>
+
+    <p class="empty-message" id="empty-message">
+        No photographs found.
+    </p>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+    <p>CAPTURING MOMENTS · CREATING STORIES</p>
+    <p>© 2026 Lumière Photography Gallery</p>
+</footer>
+
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close" id="close">&times;</button>
+
+    <div class="lightbox-content">
+
+        <div class="image-area">
+            <button class="nav-btn" id="prev">&#10094;</button>
+            <img src="" id="large-image" alt="Gallery preview">
+            <button class="nav-btn" id="next">&#10095;</button>
+        </div>
+
+        <div class="image-details">
+            <div>
+                <p class="eyebrow" id="photo-category"></p>
+                <h2 id="photo-title"></h2>
+                <p id="photo-description"></p>
+                <p class="location" id="photo-location"></p>
+            </div>
+
+            <div class="camera-info">
+                <span>CAMERA</span>
+                <p id="camera"></p>
+                <span>LENS</span>
+                <p id="lens"></p>
+                <span>SETTINGS</span>
+                <p id="settings"></p>
+            </div>
+        </div>
+
+        <div class="lightbox-bottom">
+            <span id="slide-count">01 / 16</span>
+            <button id="slideshow">▶ START SLIDESHOW</button>
+        </div>
+
+        <div class="thumbnails" id="thumbnails"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
